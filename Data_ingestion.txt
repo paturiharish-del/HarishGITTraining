@@ -1,2 +1,10 @@
 Hey,I am ingesting the data in this filee
+<<<<<<< HEAD
 Mater hear .Let me also contribute for this project.
+=======
+I am adding some more data in this file
+I am ingesting more data
+Prathima
+Dhanvin
+Aarnika
+>>>>>>> Feature_Harish_1
